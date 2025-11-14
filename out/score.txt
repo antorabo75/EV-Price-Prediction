@@ -1,0 +1,22 @@
+EV Price Prediction Model Comparison
+========================================
+
+Model: Baseline (LinearRegression)
+---------------------------------
+  R-squared (R²): 0.7205
+  Mean Absolute Error (MAE): 12,833.37 Euros
+  Root Mean Squared Error (RMSE): 20,356.59 Euros
+
+Model: Iteration (RandomForest)
+---------------------------------
+  R-squared (R²): 0.8995
+  Mean Absolute Error (MAE): 8,064.96 Euros
+  Root Mean Squared Error (RMSE): 12,209.69 Euros
+
+
+--- Validation Info ---
+Baseline (LR) 5-fold CV R² Mean (on train set): 0.8018
+Iteration (RF) 5-fold CV R² Mean (on train set): 0.8812
+
+Test Set Size: 62 samples
+Random State: 42
